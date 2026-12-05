@@ -27,7 +27,7 @@ The Passivation subsystem shall satisfy the following functional requirements.
 | PAS-F05 | The subsystem shall identify invalid or unavailable sensor readings and prevent unreliable measurements from being treated as valid process data. | Verify that incorrect data is excluded and noted. |
 | PAS-F06 | The subsystem shall maintain an independent processing timer for each applicable station. | Accurate document processing durations. |
 | PAS-F07 | The subsystem shall record actual processing times and applicable temperature measurements. | Provide records demonstrating that operating requirements were monitored. |
-| PAS-F08 | The subsystem shall monitor the final rinse TDS measurement against the 200-ppm requirement | Verify the applicable final rinse water quality requirements. |
+| PAS-F08 | The subsystem shall monitor the final rinse TDS measurement against the 200-ppm requirement. | Verify the applicable final rinse water quality requirements. |
 | PAS-F09 | The subsystem shall transmit records of chemical concentration verification results and applicable operator-entered measurements. | Support the process verification requirements established by Flexial. |
 | PAS-F10 | The subsystem shall provide operators with process status, warnings, alarms, and required verification of information. | Improve process visibility and operator awareness. |
 | PAS-F11 | The subsystem shall record applicable visual inspection and corrosion verification results. | Support passivation effectiveness verification. |
@@ -36,7 +36,7 @@ The Passivation subsystem shall satisfy the following functional requirements.
 
 ### Passivation Process Specifications
 
-Flexial's API06002 document establishes the operating requirements for the different passivation methods. [API06002 Revision T]
+Flexial's API06002 document establishes the operating requirements for the different passivation methods. [1]
 
 | Passivation Method | Bath Temperature | Immersion Duration |
 | :--- | :--- | :--- |
@@ -51,7 +51,7 @@ Flexial's API06002 document establishes the operating requirements for the diffe
 
 ### Rinse and Drying Specifications
 
-Following passivation, parts must complete the applicable rinsing and drying requirements [API06002].
+Following passivation, parts must complete the applicable rinsing and drying requirements [1].
 
 | Processing Station | Required Operation | Monitoring Requirement |
 | :--- | :--- | :--- |
@@ -65,11 +65,11 @@ Following passivation, parts must complete the applicable rinsing and drying req
 
 ### Inspection and Verification Specifications
 
-- The subsystem shall accommodate the following verification activities [API06002]:
+- The subsystem shall accommodate the following verification activities [1]:
   - Visual inspection of processed parts.
   - Copper sulfate corrosion testing, when permitted by the applicable part requirements.
   - Water immersion corrosion testing when specified or required.
-- The visual inspection requirements include the absence of stains, rust, etching, pitting, smutting, frosting, dimensional changes, and other chemical attack. Loss of temper color is acceptable. Copper sulfate testing is identified as the preferred verification method because of its shorter testing time. However, it is not permitted for food-processing parts and is not recommended for 400-series stainless steel. Water immersion testing is an alternative verification method [API06002].
+- The visual inspection requirements include the absence of stains, rust, etching, pitting, smutting, frosting, dimensional changes, and other chemical attack. Loss of temper color is acceptable. Copper sulfate testing is identified as the preferred verification method because of its shorter testing time. However, it is not permitted for food-processing parts and is not recommended for 400-series stainless steel. Water immersion testing is an alternative verification method [1].
 - The subsystem shall provide a means of recording the required sample quantities and verification results. Final acceptance shall remain dependent on the applicable inspection and quality requirements.
 
 ### Performance Specifications
@@ -100,9 +100,9 @@ The following standards and manufacturing documents influence the Passivation su
 
 | Standard or Procedure | Application to the Design |
 | :--- | :--- |
-| AMS2700 | Establishes passivation requirements for corrosion-resistant steel parts. Process type and inspection class determine applicable requirements. Parts must have their data accurate, and each part must have its data tied to the correct batch code. |
-| ASTM A967 | Establishes chemical passivation treatment requirements and applicable verification methods. Batches are required to be verified as proper and correct to pass. |
-| ASTM A380 | Complementary standard to ASTM A967. Ensures that the process and execution of passivation and rinsing in the passivation room are done correctly. This will require that parts are visually inspected properly and effectively, and the PLC cannot determine a part or batch as "Passed" without proper verification. |
+| AMS2700 | Establishes passivation requirements for corrosion-resistant steel parts. Process type and inspection class determine applicable requirements. Parts must have their data accurate, and each part must have its data tied to the correct batch code [2]. |
+| ASTM A967 | Establishes chemical passivation treatment requirements and applicable verification methods. Batches are required to be verified as proper and correct to pass [3]. |
+| ASTM A380 | Complementary standard to ASTM A967. Ensures that the process and execution of passivation and rinsing in the passivation room are done correctly. This will require that parts are visually inspected properly and effectively, and the PLC cannot determine a part or batch as "Passed" without proper verification [4]. |
 | Flexial API06002 Revision T | Establishes the specific passivation methods, process requirements, inspection procedures, and documentation requirements used by Flexial. |
 
 The passivation subsystem shall support the implementation of these requirements through measurement recording, process monitoring, and inspection of traceability.
@@ -142,7 +142,7 @@ Industrial sensors will provide measurement information to the PLC through the C
 | R3 | `R3Temp`, `R3pH`, `R3TDS`, `R3Conductivity` | pH, temperature, TDS, conductivity | 4-20mA |
 | Brightdrip | `BrightdippH`, `BrightdipConc` | pH, concentration | 4-20mA |
 
-These are preliminary project I/O assignments rather than a final allocation of passivation instruments. F1 and Brightdip require confirmation of their relationship to the passivation subsystem. In particular, the current project documentation associates F1 with pickling rather than the API06002 passivation process.
+These are preliminary project I/O assignments rather than a final allocation of passivation instruments. F1 and Brightdip require confirmation of their relationship to the passivation subsystem. In particular, the current project documentation associates F1 with pickling rather than the  passivation process.
 
 The corresponding engineering units and PLC data types are:
 
@@ -300,11 +300,9 @@ The Passivation subsystem will primarily utilize industrial instrumentation conn
 
 **Total: $23,022 **
 
-Extensive research has identified several automatic titration analyzer options as well. These can automatically measure the exact concentration of the Hydrofluoric acid and Nitric acid in the pickling tank; however, these options are much more costly than the proposed solution. We have also struggled with getting quotes from distributers and pH sensor manufacturers, so the choice of our desired pH sensors has not been made. The final selection of all sensors must remain consistent with the verification methods required by Flexial's API06002 and the selection must be verified by Flexial.
+This BOM is not final, as some sensors and instrumentation still need their prices verified by vendors, and proper pH sensors that are compatible with the acids found in the passivation process need to be properly priced. Extensive research has identified several automatic titration analyzer options as well, such as full analyzers and NIR (Near infrared) technology. These can automatically measure the exact concentration of the Hydrofluoric acid and Nitric acid in the pickling tank; however, these options are much more costly than the proposed solution, costing upwards of $30K to $40k for a singular measuring point. The final selection of all sensors must remain consistent with the verification methods required by Flexial's and the selection must be verified by Flexial.
 
 The shared PLC hardware, barcode scanner, HMI, and communication equipment are accounted for in their respective subsystem designs.
-
----
 
 ## Analysis
 
@@ -330,8 +328,7 @@ The industrial instrumentation is expected to use 4–20 mA signals where applic
 
 The general conversion equation is:
 
-$$X = X_{\min} + \left(rac{I - 4}{16}
-ight)(X_{\max} - X_{\min})$$
+X = X_min + ((I − 4) / 16) × (X_max − X_min)
 
 Where:
 
@@ -342,14 +339,13 @@ Where:
 
 For example, if a hypothetical sensor is configured for a 0–100°F measurement range, a 12-mA signal corresponds to:
 
-$$X = 0 + \left(rac{12 - 4}{16}
-ight)(100 - 0) = 50	ext{ °F}$$
+X = 0 + ((12 − 4) / 16) × (100 − 0) = 50 °F
 
 This demonstrates the proposed PLC scaling method. Actual measurement ranges will be established from the selected sensor datasheets.
 
 #### Final Rinse TDS Verification
 
-API06002 establishes a maximum final rinse TDS value of 200 ppm. The corresponding measurement evaluation is:
+ establishes a maximum final rinse TDS value of 200 ppm. The corresponding measurement evaluation is:
 
 $$	ext{TDS} < 200	ext{ ppm}$$
 
@@ -386,7 +382,7 @@ $$P(0	ext{ failures}) = (1 - p)^n$$
 
 For 60 successful trials, the one-sided 95% upper confidence bound on the failure probability is:
 
-$$p_{	ext{upper}} = 1 - 0.05^{1/60} pprox 0.0487	ext{ or } 4.87\%$$
+$$p_{	ext{upper}} = 1 - 0.05^{1/60} approx 0.0487	ext{ or } 4.87\%$$
 
 Therefore, zero failures across 60 independent trials would establish an estimated upper failure-probability bound of approximately 4.87% at the one-sided 95% confidence level. This provides a quantitative verification target for the subsystem's identification and manufacturing record functions. It does not establish the effectiveness of the chemical passivation process or replace Flexial's required quality inspections.
 
@@ -428,16 +424,16 @@ The following items will be addressed during future development:
 * **Instrumentation Integration:** Finalize the sensor locations, wiring requirements, and PLC I/O assignments associated with the passivation tanks and rinse stations.
 * **Communications:** Flexial has yet to reveal any details for connecting any part of the system with Flexnet or Epicor.
 
-These items will be reviewed by the team and Flexial before procurement and implementation. Final design decisions will be incorporated into the instrumentation selections, electrical schematics, and PLC programming during Capstone II. The completed subsystem must remain consistent with Flexial's API06002 Revision T and applicable manufacturing requirements.
+These items will be reviewed by the team and Flexial before procurement and implementation. Final design decisions will be incorporated into the instrumentation selections, electrical schematics, and PLC programming during Capstone II. The completed subsystem must remain consistent with Flexial's  Revision T and applicable manufacturing requirements.
 
 ## References
 
-[1] Flexial Corporation, “Passivation of Corrosion Resistant Steel Parts,” API06002, Rev. T, Oct. 14, 2025.
+[1] Flexial Corporation, “Passivation of Corrosion Resistant Steel Parts,” API06002, Rev. T, Oct. 14, 2025. 
 
-[2] ASTM International, “Standard Practice for Cleaning, Descaling, and Passivation of Stainless-Steel Parts, Equipment, and Systems,” ASTM A380, ASTM International, West Conshohocken, PA, USA.
+[2] SAE International, “Passivation of Corrosion Resistant Steels,” SAE AMS2700. [Online]. Available: https://www.sae.org/standards/ams2700-passivation-corrosion-resistant-steels 
 
-[3] ASTM International, “Standard Specification for Chemical Passivation Treatments for Stainless Steel Parts,” ASTM A967/A967M-25, 2025.
+[3] ASTM International, “Standard Specification for Chemical Passivation Treatments for Stainless Steel Parts,” ASTM A967/A967M-25, 2025. [Online]. Available: https://compass.astm.org/content-access?contentCode=ASTM%7CA0967_A0967M-25%7Cen-US 
 
-[4] SAE International, “Passivation of Corrosion Resistant Steels,” SAE AMS2700.
+[4] ASTM International, “Standard Practice for Cleaning, Descaling, and Passivation of Stainless-Steel Parts, Equipment, and Systems,” ASTM A380, ASTM International, West Conshohocken, PA, USA. [Online]. Available: https://store.astm.org/a0380_a0380m-25.html 
 
-[5] Tennessee Technological University, Department of Electrical and Computer Engineering, *ECE Capstone Design Handbook 2026*. Cookeville, TN, USA: Tennessee Technological University, 2026.
+[5] Tennessee Technological University, Department of Electrical and Computer Engineering, ECE Capstone Design Handbook 2026. Cookeville, TN, USA: Tennessee Technological University, 2026. 
