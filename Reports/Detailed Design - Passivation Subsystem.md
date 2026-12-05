@@ -246,24 +246,15 @@ The existing Passivation subsystem design does not identify any custom mechanica
 
 ## Buildable Schematic
 
-The Passivation subsystem will utilize the existing industrial PLC and remote I/O architecture. Individual measurement devices will interface with the PLC through their applicable transmitters or signal-conditioning equipment.
+The Passivation subsystem will utilize the industrial PLC and remote I/O architecture. Individual measurement devices will interface with the PLC through their applicable transmitters or signal-conditioning equipment.
 
 The proposed electrical architecture is:
 Industrial Sensor → Signal Transmitter → 4–20 mA Analog Input → Compact 5000 Remote I/O → EtherNet/IP → ControlLogix 5580 PLC.
 
-The PLC will process the measurement values and provide operating information to the HMI and communication subsystem. Barcode identification will be communicated to the PLC through the barcode scanning subsystem. Applicable inspection results will be entered through the approved HMI interface.
+The PLC will process the measurement values and provide operating information to the HMI and communication subsystem. Barcode identification will be communicated to the PLC. Applicable inspection results will be entered through the approved HMI interface.
 
-A final buildable electrical schematic must include:
+<img width="6026" height="3176" alt="Passivation_8Tank_and_Barcode_Schematic_v4" src="https://github.com/user-attachments/assets/58f5136a-f3c6-43a8-a6a4-655cf53e049d" />
 
-* Sensor identification and manufacturer model numbers.
-* Transmitter or signal-conditioning equipment.
-* Power supply requirements.
-* Analog input module identification.
-* Physical terminal assignments.
-* Signal wiring and grounding.
-* Cable and connector identification.
-* PLC tag assignments.
-* Equipment interface information.
 
 The exact PLC analog input module and channel assignments have not yet been finalized in the supplied project documentation. Therefore, the schematic should remain preliminary until the sponsor confirms the PLC hardware configuration and the final instrumentation selections.
 
@@ -300,7 +291,7 @@ The Passivation subsystem will primarily utilize industrial instrumentation conn
 
 **Total: $23,022 **
 
-This BOM is not final, as some sensors and instrumentation still need their prices verified by vendors, and proper pH sensors that are compatible with the acids found in the passivation process need to be properly priced. Extensive research has identified several automatic titration analyzer options as well, such as full analyzers and NIR (Near infrared) technology. These can automatically measure the exact concentration of the Hydrofluoric acid and Nitric acid in the pickling tank; however, these options are much more costly than the proposed solution, costing upwards of $30K to $40k for a singular measuring point. The final selection of all sensors must remain consistent with the verification methods required by Flexial's and the selection must be verified by Flexial.
+This BOM is not final, as some sensors and instrumentation still need their prices verified by vendors, and proper pH sensors that are compatible with the acids found in the passivation process need to be properly priced. Extensive research has identified several automatic titration analyzer options as well, such as full analyzers and NIR (near-infrared) technology. These can automatically measure the exact concentration of the Hydrofluoric acid and Nitric acid in the pickling tank; however, these options are much more costly than the proposed solution, costing upwards of $30K to $40k for a singular measuring point. The final selection of all sensors must remain consistent with the verification methods required by Flexial's and the selection must be verified by Flexial.
 
 The shared PLC hardware, barcode scanner, HMI, and communication equipment are accounted for in their respective subsystem designs.
 
