@@ -428,3 +428,5 @@ These items will be reviewed by the team and Flexial before procurement and impl
 [4] ASTM International, “Standard Practice for Cleaning, Descaling, and Passivation of Stainless-Steel Parts, Equipment, and Systems,” ASTM A380, ASTM International, West Conshohocken, PA, USA. [Online]. Available: https://store.astm.org/a0380_a0380m-25.html 
 
 [5] Tennessee Technological University, Department of Electrical and Computer Engineering, ECE Capstone Design Handbook 2026. Cookeville, TN, USA: Tennessee Technological University, 2026. 
+
+This document was created and put together in a collaborative effort by George Songer and Izaiah Townsend-Wilson
