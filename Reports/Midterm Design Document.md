@@ -406,6 +406,20 @@ To ensure these ethical and safety considerations are addressed throughout devel
 
 Ultimately, the goal of the project is not simply to increase manufacturing efficiency, but to develop a reliable automation system that considers the safety of employees, the accuracy of manufacturing records, and the long-term responsibilities associated with industrial automation.
 
+## **Ethical, Professional, and Standards Considerations**
+
+The design and implementation of the PLC system must follow appropriate ethical and professional engineering practices. The IEEE Code of Ethics emphasizes the responsibility of engineers to protect public safety, health, and welfare while maintaining honesty, integrity, and professional accountability. These principles are directly relevant to Flexial because the system will operate around hazardous chemicals and equipment while collecting information used to monitor manufacturing processes. The system must be designed and tested responsibly, and any known limitations or potential safety concerns should be communicated rather than overlooked.
+
+Several safety standards are relevant to the proposed system. OSHA 29 CFR 1910.1200, the Hazard Communication Standard, addresses the communication of chemical hazards through appropriate labeling, safety data sheets, and employee training. This is particularly important at Flexial because employees work around nitric acid and hydrofluoric acid during manufacturing operations. OSHA 29 CFR 1910.147, the Control of Hazardous Energy Standard, addresses lockout/tagout procedures when employees perform maintenance or servicing on equipment. Since the PLC will automatically control selected valves and equipment, maintenance personnel must be able to properly isolate hazardous energy and prevent unexpected equipment activation. PLC programming alone does not replace the physical isolation procedures required for maintenance.
+
+The project also incorporates IEC 62443-3-3 and IEC 62443-4-2 as part of its cybersecurity considerations. These standards inform the proposed separation of system components into security zones, the use of a DMZ for remote viewing, and the placement of a firewall between the remote viewing system and the PLC network. These measures support the read-only requirement by restricting remote access and helping prevent unauthorized changes to PLC operations.
+
+Additional electrical and equipment considerations are addressed through NEC Articles 430 and 500 and NFPA 496, as identified in the original design proposal. These standards inform the proposed electrical protection, separation of signal and power wiring, and protection of the PLC enclosure from potentially harmful environmental conditions. IEC 61131-3 will also guide the organization and programming of the PLC logic to support consistent and maintainable control operations.
+
+To ensure these ethical and safety considerations are addressed throughout development, the team should test the system for sensor faults, communication interruptions, unexpected shutdowns, and incorrect operating conditions before implementation. Safety-related functions and physical energy-isolation procedures must also be reviewed with Flexial personnel responsible for equipment safety and maintenance. The team should document testing results honestly and identify any remaining limitations.
+
+Ultimately, the goal of the project is not simply to increase manufacturing efficiency, but to develop a reliable automation system that considers the safety of employees, the accuracy of manufacturing records, and the long-term responsibilities associated with industrial automation.
+
 ### Standards Application and Verification
 
 The following verification matrix identifies the applicable standards and company procedures, explains how they affect the proposed PLC system, and establishes methods for verifying the associated design requirements.
