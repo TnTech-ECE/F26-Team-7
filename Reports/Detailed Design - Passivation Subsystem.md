@@ -280,16 +280,16 @@ The Passivation subsystem will primarily utilize industrial instrumentation conn
 
 | Component | Manufacturer | Model | Quantity | Estimated Cost |
 | :--- | :--- | :--- | :--- | :--- |
-| Temperature Sensor | AutomationDirect | RTD1-C12-03 | 3 | $348 |
+| Temperature Sensor | AutomationDirect | RTD1-C12-03 | 6 | $696 |
 | Conductivity/TDS Sensor | Icon Process Controls | C450-G-M-1-M | 1 | $674 |
 | pH Sensor | Sensorex industrial pH product family | TBD | 7 | Quote required, Specific model not selected |
 | Concentration Sensor | Yokogawa | ISC40G-GS-T1-10 | 1 | $2,800 |
 | Transmitter | Yokogawa | FLXA21 | 1 | $2,000 |
 | Ultrasonic Immersion Concentration Sensor | SensoTech | Immersion Sensor 40-14 (PFA/ETFE) | 1 | $3,500 |
 | LiquiSonic Controller (4–20 mA) | SensoTech | LiquiSonic Controller 20 V10 | 1 | $8,600 |
-| Concentration Sensor | Emerson | Rosemount 228 | 3 | $5,100 |
+| Concentration Sensor | Emerson | Rosemount 228 | 4 | $6,800 |
 
-**Total: $23,022 **
+**Total: $25,070**
 
 This BOM is not final, as some sensors and instrumentation still need their prices verified by vendors, and proper pH sensors that are compatible with the acids found in the passivation process need to be properly priced. Extensive research has identified several automatic titration analyzer options as well, such as full analyzers and NIR (near-infrared) technology. These can automatically measure the exact concentration of the Hydrofluoric acid and Nitric acid in the pickling tank; however, these options are much more costly than the proposed solution, costing upwards of $30K to $40k for a singular measuring point. The final selection of all sensors must remain consistent with the verification methods required by Flexial's and the selection must be verified by Flexial.
 
